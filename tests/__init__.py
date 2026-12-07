@@ -1,1 +1,1 @@
-"""Standard-library tests for the Catalog artifact."""
+"""Standard-library tests for the CatalogRowErasure package."""
