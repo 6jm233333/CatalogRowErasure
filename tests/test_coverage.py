@@ -35,7 +35,7 @@ def enumerate_coverage(rows, displays, weights, allow_full_erasure):
 
 class CoverageTests(unittest.TestCase):
 
-    def test_theorem_weighted_and_boundary_examples(self):
+    def test_weighted_bounds_and_edge_cases(self):
         self.assertEqual(marginal_bounds((.9, .4, .2), (.8, .15, .05)),
                          (Fraction(13, 40), Fraction(1, 2)))
         self.assertEqual(marginal_bounds((.5, .3, .2), (1, 0, 0)),
